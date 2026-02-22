@@ -1,0 +1,10 @@
+[package]
+name = "string-cipher"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+[[bin]]
+name = "caesar-cli"
+path = "apps/caesar_cli.rs"
